@@ -14,3 +14,6 @@ Once you have your Dark Sky API key, go back to your Glitch project and open the
 
 ## Step 4
 
+Go into the "PUBLIC" folder and open index/html. Once in there, scroll down until you see a list of cities. Change any of them to your desired city with accurate longitude and latitude. Volia! You are done. 
+
+To embed it, simply copy the Glitch URL and plug in the right spot in index2.html.

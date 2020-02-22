@@ -5,3 +5,4 @@ To launch setup on your SmartDisplayPi, head over to settings and click on "Laun
 * To login, run `sudo nano /home/pi/.Xsession` and delete _everything_ after `chromium-browser`. Reboot and once you log in, revert back by following the kiosk.sh file.
 * _Please_ run `cd SmartDisplayPi && git pull` to update any repo changes
 * Be patient with the installga.sh. You will need to login via the link provided eventually.
+* To go back, simply drag your finger from the left side of the screen to the middle, and vice versa to go forward (similiar to Android 10 gestures)

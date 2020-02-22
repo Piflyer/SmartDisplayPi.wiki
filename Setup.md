@@ -3,5 +3,5 @@ To launch setup on your SmartDisplayPi, head over to settings and click on "Laun
 
 * You will need to either set your calendar public or login to Google Chromium with your account
 * To login, run `sudo nano /home/pi/.Xsession` and delete _everything_ after `chromium-browser`. Reboot and once you log in, revert back by following the kiosk.sh file.
-* _Please_ run `cd SmartDisplayPi && git pull` to update any changes
+* _Please_ run `cd SmartDisplayPi && git pull` to update any repo changes
 * Be patient with the installga.sh. You will need to login via the link provided eventually.
